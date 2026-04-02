@@ -1,0 +1,51 @@
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+build/
+
+# Java / Spring Boot
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Python (if any)
+__pycache__/
+*.py[cod]
+*$py.class
+vnev/
+.venv/
+env/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+boot_log*.txt
+run_log*.txt
+dev_run_log*.txt
+log_utf8.txt
+build.log
+
+# Editor directories and files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.iws
+*.iml
+*.ipr
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
